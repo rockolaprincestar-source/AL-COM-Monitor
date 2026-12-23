@@ -1,0 +1,1 @@
+window.PANEL_DATA = {"actualizado": "12:18:46", "filas": [{"trafico": "AC-261650", "pedimento": "6012137", "cliente": "COMERCIALIZADORA DE CARNICOS SAN JUAN", "caja": "5834", "linea": "GONZALEZ", "recibido": "21/12/2026 00:00", "reconocimiento": "-", "desaduanado": "PENDIENTE", "ejecutivo": "FRIDA", "estatus": "EN PROCESO", "claseFila": "st-proc", "clasePill": "pill-proc"}]};
